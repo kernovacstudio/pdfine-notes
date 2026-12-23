@@ -1,10 +1,10 @@
 # Política de privacidad de PDFine Notes
 
-Última actualización: 22 de diciembre de 2026
+Última actualización: 23 de diciembre de 2026
 
 ## Quiénes somos y a qué aplica
 
-PDFine Notes no recopila, vende ni comparte tus datos personales. Tus documentos se abren, editan y guardan solo en tu teléfono.
+PDFine Notes no vende tus datos personales. Tus documentos se abren, editan y guardan solo en tu teléfono. La versión gratuita muestra anuncios con recompensa (que tú eliges ver) a través de Google AdMob, como se explica más abajo.
 
 Esta política explica cómo trata tu información la aplicación **PDFine Notes** para Android, publicada en Google Play por **Kernovac Studio** (el "desarrollador", "nosotros"). Al usar la aplicación aceptas lo que se describe aquí.
 
@@ -13,19 +13,34 @@ Esta política explica cómo trata tu información la aplicación **PDFine Notes
 La aplicación no tiene servidores propios ni envía información al desarrollador. En concreto:
 
 - No pide crear una cuenta ni iniciar sesión.
-- No muestra publicidad.
-- No usa herramientas de publicidad ni de seguimiento entre apps.
-- No recopila tu nombre, correo, ubicación ni contactos.
+- No recopila tu nombre, correo, ubicación precisa ni contactos.
 - No graba ni guarda tu voz.
-- No vende ni comparte datos con terceros.
+- No sube tus documentos a internet.
+- No vende tus datos a nadie.
 
 ## Tus documentos
 
-Todo el trabajo con tus PDF ocurre en tu teléfono: leer, anotar, resaltar, escribir textos, firmar, buscar, unir, comprimir, extraer o eliminar páginas, escanear documentos y crear documentos nuevos. Ningún archivo se sube a internet.
+Todo el trabajo con tus PDF ocurre en tu teléfono: leer, anotar, resaltar, escribir textos, firmar, buscar, unir, comprimir, extraer o eliminar páginas, escanear documentos y crear documentos nuevos. Ningún archivo se sube a internet, y los anuncios nunca tienen acceso a tus documentos.
 
 - La aplicación solo accede a los archivos que tú eliges con el selector del sistema o que abres con ella desde otra app (por ejemplo, un correo o un chat).
 - Los archivos que guardas quedan en la carpeta que tú eliges, y son tuyos.
 - Un PDF nuevo que creas y no guardas se borra al salir; no queda ninguna copia.
+
+## Anuncios (Google AdMob)
+
+La versión gratuita de PDFine Notes muestra **anuncios con recompensa**: solo aparecen cuando tú tocas un botón para ver uno a cambio de algo (por ejemplo, más páginas de traducción o más usos de las herramientas Unir, Comprimir, Extraer y Eliminar páginas). La aplicación no muestra anuncios por sorpresa, ni mientras lees, anotas, firmas, escaneas o transcribes.
+
+Los anuncios los sirve **Google AdMob**, un servicio de Google. Para mostrar anuncios, medir su rendimiento y prevenir fraudes, AdMob puede recopilar y tratar:
+
+- El **identificador de publicidad** del dispositivo (puedes restablecerlo o eliminarlo en los ajustes de tu teléfono: Ajustes → Google → Anuncios, o Ajustes → Privacidad → Anuncios).
+- La **ubicación aproximada**, deducida de la dirección IP.
+- **Datos técnicos y de diagnóstico** del dispositivo y de la app (modelo, versión del sistema, interacción con los anuncios, rendimiento).
+
+Estos datos los trata Google según su [Política de Privacidad](https://policies.google.com/privacy) y su información sobre [cómo usa Google los datos de las apps que usan sus servicios](https://policies.google.com/technologies/partner-sites). El desarrollador no recibe esos datos de forma que te identifiquen; solo ve estadísticas agregadas de los anuncios.
+
+**Consentimiento.** Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, la aplicación te pide tu consentimiento antes de mostrar anuncios, mediante la herramienta de privacidad de Google (UMP). Puedes cambiar tu elección cuando quieras en **Ajustes → Opciones de privacidad de anuncios**.
+
+**Sin anuncios.** Con **PDFine Pro** no se muestran anuncios y el sistema de anuncios ni siquiera se inicia.
 
 ## Datos guardados en tu teléfono
 
@@ -39,7 +54,7 @@ Para que la aplicación sea cómoda, guarda algunos datos **solo en tu dispositi
 | Tu firma, si la guardas | Ponerla en tus documentos con un toque |
 | Texto de la transcripción en curso | Que no se pierda si cierras la app antes de crear el PDF |
 | Paquete de idioma del traductor | Traducir sin conexión |
-| Estado de PDFine Pro y contador de la prueba gratuita | Que Pro funcione sin conexión y saber cuánta prueba te queda |
+| Estado de PDFine Pro, contador de la prueba gratuita y usos gratis de las herramientas | Saber cuántos usos gratis te quedan y que Pro funcione sin conexión |
 
 Puedes borrarlos cuando quieras: **Ajustes → Limpiar recientes** borra la lista de recientes y las páginas guardadas, **Ajustes → Paquete de idioma** elimina el traductor, la firma se reemplaza dibujando una nueva y la transcripción se borra con **Nueva transcripción**. Al desinstalar la aplicación se borra todo.
 
@@ -65,35 +80,36 @@ PDFine Notes pide permiso de micrófono **solo cuando tú activas** el dictado p
 
 ## Datos técnicos de diagnóstico (Google ML Kit)
 
-Para leer el texto que aparece dentro de imágenes y para escanear documentos, la aplicación usa Google ML Kit. Aunque el procesamiento se hace en tu teléfono y **el contenido de tus documentos nunca se envía**, ML Kit transmite a Google datos técnicos para diagnóstico y análisis de uso: información del dispositivo (fabricante, modelo y versión del sistema), información de la aplicación (nombre del paquete y versión) y métricas de rendimiento (como el tiempo de procesamiento). Estos datos viajan cifrados, no se comparten con terceros y se rigen por la [Política de Privacidad de Google](https://policies.google.com/privacy). Más información: [divulgación de datos de ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).
+Para leer el texto que aparece dentro de imágenes y para escanear documentos, la aplicación usa Google ML Kit. Aunque el procesamiento se hace en tu teléfono y **el contenido de tus documentos nunca se envía**, ML Kit transmite a Google datos técnicos para diagnóstico y análisis de uso: información del dispositivo (fabricante, modelo y versión del sistema), información de la aplicación (nombre del paquete y versión) y métricas de rendimiento (como el tiempo de procesamiento). Estos datos viajan cifrados y se rigen por la [Política de Privacidad de Google](https://policies.google.com/privacy). Más información: [divulgación de datos de ML Kit](https://developers.google.com/ml-kit/android-data-disclosure).
 
 ## Suscripción a PDFine Pro
 
-PDFine Pro es una suscripción opcional, mensual o anual, que desbloquea el traductor sin límites. Si te suscribes, el pago lo procesa **Google Play**. Nosotros no recibimos ni guardamos tus datos de pago (como tu tarjeta), tu nombre ni tu correo.
+PDFine Pro es una suscripción opcional, mensual o anual, que desbloquea el traductor y las herramientas sin límites y **quita todos los anuncios**. Si te suscribes, el pago lo procesa **Google Play**. Nosotros no recibimos ni guardamos tus datos de pago (como tu tarjeta), tu nombre ni tu correo.
 
 - La aplicación solo consulta a Google Play si tu cuenta de Google tiene una suscripción activa a PDFine Pro.
-- Ese estado y el contador de la prueba gratuita se guardan en tu teléfono, como se indica arriba.
+- Ese estado y los contadores de usos gratis se guardan en tu teléfono, como se indica arriba.
 - Puedes administrar o cancelar la suscripción desde Google Play en cualquier momento.
 - Google trata los datos de la compra según su propia [Política de Privacidad](https://policies.google.com/privacy). Las condiciones de la suscripción están en las [Condiciones del Servicio](https://kernovacstudio.github.io/pdfine-notes/terminos.html).
 
 ## Permisos que usa la aplicación
 
-La aplicación pide solo los permisos que necesita para funcionar, y ninguno sirve para recopilar datos.
+La aplicación pide solo los permisos que necesita para funcionar.
 
 | Permiso | Para qué se usa |
 | --- | --- |
 | Micrófono | Dictado por voz y Transcribir voz; solo se pide cuando activas esas funciones |
-| Estado de la red | Saber si hay conexión antes de descargar el paquete de idioma o de dictar por voz |
+| Internet y estado de la red | Descargar el paquete de idioma, dictar por voz y cargar los anuncios con recompensa |
+| Identificador de publicidad (AD_ID) | Lo usa Google AdMob para los anuncios (no se usa con PDFine Pro) |
 | Escritura en almacenamiento (solo Android 9 o anterior) | Guardar los PDF comprimidos en la carpeta Descargas |
 | Compras de Google Play | Mostrar los planes de PDFine Pro y comprobar si tu suscripción está activa |
 
-La aplicación **no** pide acceso a todos tus archivos, a la cámara, a la ubicación ni a los contactos. (El escáner usa la cámara a través de los servicios de Google Play, como se explica arriba, sin que PDFine Notes tenga permiso de cámara).
+La aplicación **no** pide acceso a todos tus archivos, a la cámara, a la ubicación precisa ni a los contactos. (El escáner usa la cámara a través de los servicios de Google Play, como se explica arriba, sin que PDFine Notes tenga permiso de cámara).
 
 ## Soporte, menores y cambios
 
 **Si nos escribes.** Si usas la opción "Reportar un problema" o nos envías un correo, recibiremos tu dirección de correo y lo que nos cuentes. Lo usamos solo para responderte y no lo compartimos con nadie.
 
-**Menores de edad.** La aplicación no está dirigida a menores de 13 años y no recopila datos de ningún usuario, incluidos los menores.
+**Menores de edad.** La aplicación no está dirigida a menores de 13 años. El desarrollador no recopila datos de ningún usuario, incluidos los menores; los anuncios se rigen por las políticas de Google AdMob.
 
 **Seguridad.** Como tus documentos y datos no salen de tu teléfono, su protección depende de la seguridad de tu propio dispositivo (bloqueo de pantalla, actualizaciones del sistema).
 
